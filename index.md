@@ -15,8 +15,10 @@ The seminar gave rise to BriGap (Bridges and Gaps between Formal and Computation
 ### Upcoming sessions
 
 - 2026/12/10 16:30-17:30 UTC+1: **Jonathan Ginzburg** (Université Paris Cité)  
-  Title: **\[TBA\]**  
-  Abstract: *\[TBA\]*
+  Title: **Memory Oriented Semantics**  
+  Abstract: *Information states in formal semantics (e.g., Maier, 2016, Dotlacil and Roelofsen, 2020) bear little resemblance to memory states posited in Cognitive Neuroscience (e.g., Bastin et al., 2019, Wixted and Yilmaz 2026). In particular, there has been no serious attempt to model Long-Term memory (LTM) in formal semantics (though there are some recent philosophical accounts of certain memory processes, in particular, episodic or experiential memories; Robins, 2022). This leads to intrinsic conceptual shortcomings: three key ones are (i) existing models do not offer an account of long-term conversational dynamics-the management of information across distinct conversational episodes (ii) forgetting, a pervasive feature of interaction (Ginzburg, Eliasmith, and Lücking, 2024; Autore, Drew, and Ryan, 2025), is not accommodated. (iii) Associativity of recollection, an important feature of topicality exemplified below, cannot be captured.
+  In this talk I will point to various semantic phenomena impacted by these short-comings and which call for a memory-oriented semantics. I will sketch an approach that synthesizes a symbolic dynamic semantics for dialogue with a cognitive neuroscience approach to semantic representation (Eliasmith, 2013; Larsson et al., 2025). More specifically, I will argue that such a semantics needs to involve three levels: (i) a high-level symbolic theory which specifies inter alia interactional coherence, (ii) a vector-symbolic level needed to ground notions of activation, and (iii) a level of neural circuits, which corresponds to the brain networks implementing the requisite cognitive processes. These three levels can be thought of as Marrian levels (Marr, 1982), but feedback loops between different levels are crucial for explicating break-down and repair, as well as also for local relevance. 
+  Joint work with Andy Lücking, Robin Cooper, Staffan Larsson, Shiyun Dong*
 - 2027/01/14 16:30-17:30 UTC+1: **Sina Zarrieß** (University of Bielefeld)  
   Title: **\[TBA\]**  
   Abstract: *\[TBA\]*
